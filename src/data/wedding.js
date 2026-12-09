@@ -1,0 +1,53 @@
+// All wedding details live here. Edit this file to change text, times or links.
+
+export const GROOM = 'Syed Sibt\u2011e\u2011Hassan'
+export const BRIDE = 'D/O Syed Dayyan Ahmed Shah'
+
+export const FAMILY = 'All Family Members, Brothers, Sisters, Bhabhies & Cousins.'
+
+export const DEVELOPER = {
+  name: 'Syed Shahzil',
+  url: 'https://www.linkedin.com/in/syedshahzil/'
+}
+
+export const MEHNDI = {
+  id: 'mehndi',
+  title: 'MEHNDI',
+  date: 'Tuesday, 22 December 2026',
+  // Pakistan Standard Time is UTC+5 and has no daylight saving.
+  target: '2026-12-22T19:00:00+05:00',
+  items: [{ emoji: '🌿', time: '07:00 PM', label: 'Rasm-e-Henna' }],
+  venue: { name: 'Chiragh Marquee', address: 'Kotli Bawa, Pasrur, Pakistan' },
+  mapLabel: 'VIEW MEHNDI LOCATION',
+  mapUrl:
+    'https://www.google.com/maps/search/?api=1&query=Chiragh+Marque%2C+Kotli+Bawa+Faqir+Chand%2C+Pasrur%2C+Pakistan'
+}
+
+export const BARAT = {
+  id: 'barat',
+  title: 'BARAT',
+  date: 'Wednesday, 23 December 2026',
+  // Pakistan Standard Time is UTC+5 and has no daylight saving.
+  target: '2026-12-23T11:00:00+05:00',
+  items: [
+    { emoji: '🚗', time: '01:00 PM', label: 'Entry of Barat' },
+    { emoji: '💍', time: '02:00 PM', label: 'Nikkah' },
+    { emoji: '🕊️', time: '04:30 PM', label: 'Rukhsati' }
+  ],
+  venue: { name: 'Chiragh Marquee', address: 'Kotli Bawa, Pasrur, Pakistan' },
+  mapLabel: 'VIEW BARAT LOCATION',
+  mapUrl:
+    'https://www.google.com/maps/search/?api=1&query=Chiragh+Marque%2C+Kotli+Bawa+Faqir+Chand%2C+Pasrur%2C+Pakistan'
+}
+
+export const WALIMA = {
+  id: 'walima',
+  title: 'WALIMA CEREMONY',
+  date: 'Thursday, 24 December 2026',
+  target: '2026-12-24T13:00:00+05:00',
+  items: [{ emoji: '🌹', time: '1:00 PM', label: '' }],
+  venue: { name: 'Ajwa Marriage Hall', address: 'Noorkoat Road, Shakargarh, Pakistan' },
+  mapLabel: 'VIEW WALIMA LOCATION',
+  mapUrl:
+    'https://www.google.com/maps/search/?api=1&query=Ajwa+Marriage+Hall%2C+Noorkoat+Road%2C+Shakargarh%2C+Pakistan'
+}
